@@ -41,7 +41,7 @@
 - https://github.com/rackt/react-a11y
 
 ###I18n
-- http://formatjs.io/react
+- http://formatjs.io/react (wait for v2's release)
 
 ###[RDFa](http://rdfa.info)
 - Query HTML Documents
