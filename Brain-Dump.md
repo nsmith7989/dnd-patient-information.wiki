@@ -38,7 +38,7 @@
 - Easily debug state history and outcomes
 
 ###A11y
-- https://github.com/rackt/react-a11y
+- https://github.com/rackt/react-a11y (currently not compatible with React 0.14)
 
 ###I18n
 - http://formatjs.io/react (wait for v2's release)
