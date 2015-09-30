@@ -16,8 +16,8 @@
 
 
 ###Collections
-- Medications
-- Previous/Current Conditions
+- Medication History
+- Condition History
 - Family History
 - Insurance
 - Emergency Contact
